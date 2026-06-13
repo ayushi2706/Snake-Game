@@ -1,12 +1,1 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/hPg6U8MY)
-# COE2SH4-PPA3Template
-Project Preparation Activity 3
-
-You must watch the briefing video and read through the manual to engage in the development activities.
-
-
-Section: L01, L01
-
-MacID: salwaa3, hassm7
-
-StudentID: 400571398, 400522175
+Final Project for course (COMPENG 2SH4 - Principles of Programming). Colloborated with Mawa Hassan.
